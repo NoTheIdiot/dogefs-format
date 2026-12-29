@@ -1,0 +1,11 @@
+Source: dogefs
+Section: utils
+Priority: optional
+Maintainer: NAME <EMAIL>
+Build-Depends: debhelper-compat (= 13), clang
+Standards-Version: 4.6.2
+
+Package: dogefs
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: DogeFS CLI tool
