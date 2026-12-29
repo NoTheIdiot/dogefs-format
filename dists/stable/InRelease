@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: DogeFS
+Label: DogeFS
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Date: Tue, 29 Dec 2026 16:00:17 +0000
+MD5Sum:
+ 40949ecad1d6923726335f54f1e11fd8 390 main/binary-amd64/Packages
+ 495f1ce816d7efae0cafc5105b3e87ae 321 main/binary-amd64/Packages.gz
+SHA256:
+ e0a18d7f31879ee76b00bc2ae8b63e70c6e935986229e7c4e6b1bf2aeed2d808 390 main/binary-amd64/Packages
+ de23d011246542341afff105c30180406c57474b115e447d2a6281197859021c 321 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQT+CnLYyRyCF7ZXZP/lFwXXy4GZdAUCazPZFhscZ29oanVuaGVl
+ODI2NjZAb3V0bG9vay5jb20ACgkQ5RcF18uBmXR4QQEAyisjAxV2M91o7wBxo4Zo
+yeao+9tKXzg+L+YLv0D0PnIBAK9ZbaLiC2Hl+5ycy5KzQKC22ThNpj58EyM0xdlL
+lpIN
+=pLn9
+-----END PGP SIGNATURE-----

@@ -1,0 +1,13 @@
+Package: dogefs
+Version: 1.0
+Architecture: amd64
+Maintainer: NoTheIdiot <gohjunhee82666@outlook.com>
+Filename: pool/main/dogefs_1.0_amd64.deb
+Size: 7340
+MD5sum: 9aef4695c81f50382995e0387eb9421b
+SHA1: 14b4a724e82043fcf57e595788a152fa8d03e4f5
+SHA256: d50a51a8f06b971ac491c3dbb152a278a8c7b0cf220035006cb024619c5fc2be
+Section: utils
+Priority: optional
+Description: DogeFS command-line utility
+
